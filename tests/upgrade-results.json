@@ -1,0 +1,61 @@
+[
+ {
+  "id": "[U-A]",
+  "name": "6.2 → 7.0 from another folder (spaces, Turkish letters, &) in the same browser profile",
+  "pass": true,
+  "details": {
+   "made": 4,
+   "a1": {
+    "det": 4,
+    "key": true
+   },
+   "a2": {
+    "n": 4,
+    "tap": 9,
+    "goal": 4,
+    "prep": [
+     8,
+     null
+    ],
+    "keyCopied": false,
+    "oldYr": 4,
+    "oldKey": true
+   },
+   "err": []
+  }
+ },
+ {
+  "id": "[U-B]",
+  "name": "eski-veriyi-aktar.html export → 7.0 import in a clean profile (records + settings, no key, no duplicates)",
+  "pass": true,
+  "details": {
+   "expFile": "eft-ve-sedona-6.2-veri-2026-12-20.json",
+   "expSum": "Kayıt\n4\nNotlu kayıt\n0\nAçılmış ders\n0\nAyarlar\nvar\nAPI anahtarı\nvar — dosyaya yazılmayacak",
+   "b": {
+    "type": "legacy62",
+    "n": 4,
+    "fresh": 4,
+    "after": 4,
+    "tap": 9,
+    "again": 0,
+    "hasKeyInFile": false
+   },
+   "err": []
+  }
+ },
+ {
+  "id": "[U-C]",
+  "name": "6.2's own CSV export → 7.0 import (records only; settings and lesson progress are not in a CSV)",
+  "pass": true,
+  "details": {
+   "c": {
+    "type": "csv62",
+    "n": 4,
+    "after": 4,
+    "topic": "İlk cümle \"tırnak\", virgül",
+    "tap": 6
+   },
+   "err": []
+  }
+ }
+]

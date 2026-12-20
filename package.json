@@ -1,0 +1,14 @@
+{
+  "name": "eft-ve-sedona",
+  "version": "7.0.0",
+  "private": true,
+  "description": "EFT ve Sedona 7.0 — tek kaynak web uygulaması; Windows ve Android paketleri aynı index.html dosyasını kullanır.",
+  "scripts": {
+    "build": "python3 tools/build_web.py",
+    "test": "node tests/acceptance.js && node tests/keys.js && node tests/delete-all.js && node tests/upgrade.js && node tests/fold.js && node tests/visual.js",
+    "screens": "node tests/screens.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "23.11.1"
+  }
+}

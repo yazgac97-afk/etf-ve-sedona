@@ -1,0 +1,4 @@
+const { open, sleep } = require('./harness');
+(async()=>{ const {browser,page,log}=await open({});
+const r = await page.evaluate(()=>{ for(let i=0;i<3;i++) ES.Data.upsert(ES.newEvent('eft',{topic:'x'+i})); ES.Actions.nav({tab:'settings'}); const btn=!!document.querySelector('[data-a=deleteAllAsk]'); ES.Actions.deleteAllAsk(); const sheet=!!document.querySelector('[data-a=deleteAllDo]'); ES.Actions.deleteAllDo(); const after=ES.Data.events.length; const stored=JSON.parse(localStorage.getItem('es7:events')).length; ES.Actions.impRollback(); return {btn,sheet,after,stored,back:ES.Data.events.length, backStored: JSON.parse(localStorage.getItem('es7:events')).length}; });
+const ok=r.btn&&r.sheet&&r.after===0&&r.stored===0&&r.back===3&&r.backStored===3&&!log.errors.length; console.log((ok?'PASS':'FAIL')+' [D] Tüm kayıtları sil + Geri al', JSON.stringify(r)); await browser.close(); })();

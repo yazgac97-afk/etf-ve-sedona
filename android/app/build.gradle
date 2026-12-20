@@ -1,0 +1,37 @@
+/* EFT ve Sedona 7.0 — Android shell. The web app is copied from ../dist/web/index.html (the same file as the Windows build).
+   Release signing: the key is NOT part of this source package. Provide it through environment variables:
+     ES_KEYSTORE=/path/to/eft-ve-sedona.p12  ES_KEYSTORE_PASS=...  ES_KEY_ALIAS=eftvesedona  ES_KEY_PASS=...
+   Without them only the debug variant (separate app id com.eray.yaklasma.debug) can be built. */
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.eray.yaklasma'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.eray.yaklasma'
+        minSdk 24
+        targetSdk 29          // same as 6.2; raising it changes storage/WebView behaviour and needs its own migration test
+        versionCode 10        // 6.2 was 9
+        versionName '7.0'
+    }
+    signingConfigs {
+        release {
+            if (System.getenv('ES_KEYSTORE')) {
+                storeFile file(System.getenv('ES_KEYSTORE')); storeType 'pkcs12'
+                storePassword System.getenv('ES_KEYSTORE_PASS'); keyAlias System.getenv('ES_KEY_ALIAS'); keyPassword System.getenv('ES_KEY_PASS')
+                v1SigningEnabled true; v2SigningEnabled true
+            }
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.release; resValue 'string', 'app_name', 'EFT ve Sedona' }
+        debug { applicationIdSuffix '.debug'; versionNameSuffix '-debug'; resValue 'string', 'app_name', 'EFT ve Sedona (deneme)' }
+    }
+    lint { targetSdk 34; abortOnError false }
+}
+
+tasks.register('copyWebApp', Copy) {
+    from("$rootDir/../dist/web") { include 'index.html' }
+    into "$projectDir/src/main/assets"
+}
+preBuild.dependsOn copyWebApp

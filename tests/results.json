@@ -1,0 +1,468 @@
+{
+ "at": "2026-12-20T08:05:39.307Z",
+ "chrome": "headless",
+ "results": [
+  {
+   "id": "[01]",
+   "name": "Clean install, offline, no API key: all core flows, 40 lesson views, exports, zero network requests",
+   "pass": true,
+   "details": {
+    "quickStep": "after",
+    "afterQuick": {
+     "n": 1,
+     "aw": 1,
+     "sess": false
+    },
+    "prepAfterEft": "want",
+    "eftStep": "result",
+    "sedona": [
+     [
+      "letgo",
+      8,
+      "result"
+     ],
+     [
+      "welcome",
+      4,
+      "result"
+     ],
+     [
+      "dive",
+      4,
+      "result"
+     ]
+    ],
+    "lessons": {
+     "n": 40,
+     "ok": true
+    },
+    "files": [
+     "eft-ve-sedona-tum-2026-12-20.csv",
+     "eft-ve-sedona-yedek-2026-12-20.json"
+    ],
+    "events": [
+     "sedona",
+     "sedona",
+     "sedona",
+     "eft",
+     "prep",
+     "quick"
+    ],
+    "requests": [],
+    "errors": []
+   }
+  },
+  {
+   "id": "[02]",
+   "name": "Sedona TR→EN→TR at question 3/8 keeps question, want, score, round; 4-question set ends cleanly; Welcome has no Want step",
+   "pass": true,
+   "details": {
+    "a": {
+     "step": "q",
+     "qi": 2,
+     "want": "approval",
+     "start": 6,
+     "round": 1,
+     "feel": "göğsümde sıkışma",
+     "counter": "Tur 1 · Soru 3/8",
+     "q": "Bırakır mısın?"
+    },
+    "b": {
+     "step": "q",
+     "qi": 2,
+     "want": "approval",
+     "start": 6,
+     "round": 1,
+     "feel": "göğsümde sıkışma",
+     "counter": "Round 1 · Question 3/8",
+     "q": "Would you let it go?"
+    },
+    "c": {
+     "step": "q",
+     "qi": 2,
+     "want": "approval",
+     "start": 6,
+     "round": 1,
+     "feel": "göğsümde sıkışma",
+     "counter": "Tur 1 · Soru 3/8",
+     "q": "Bırakır mısın?"
+    },
+    "n": 4,
+    "fin": "result",
+    "r1": [
+     "His",
+     "Yol",
+     "Sorular",
+     "Sonuç"
+    ],
+    "err": []
+   }
+  },
+  {
+   "id": "[03]",
+   "name": "EFT: pause at point 3, help, resize, background/return keep score, setup, reminder, point and remaining time; paused stays paused on Next; result opens once",
+   "pass": true,
+   "details": {
+    "before": {
+     "pt": 2,
+     "rem": 3993,
+     "paused": true,
+     "setup": "Kendi kurulum cümlem.",
+     "rem2": "Kendi hatırlatmam",
+     "first": 6
+    },
+    "after": {
+     "pt": 2,
+     "rem": 3993,
+     "paused": true,
+     "setup": "Kendi kurulum cümlem.",
+     "rem2": "Kendi hatırlatmam",
+     "first": 6,
+     "counter": "Tur 1 · Nokta 3/8"
+    },
+    "pausedNext": {
+     "pt": 3,
+     "paused": true,
+     "running": false,
+     "btn": "Devam et"
+    },
+    "res": {
+     "step": "result",
+     "rounds": 1
+    },
+    "res2": {
+     "step": "result",
+     "rounds": 1
+    },
+    "err": []
+   }
+  },
+  {
+   "id": "[04]",
+   "name": "Breathing: 6 cycles = 60 s of active time (paused time excluded); double tap and timer+Next race advance exactly one step",
+   "pass": true,
+   "details": {
+    "mid": 30024,
+    "cyc": "Döngü 6/6",
+    "at59": "breath",
+    "at60": {
+     "step": "after",
+     "ms": 60000
+    },
+    "dbl": {
+     "step": "after",
+     "seq": 1
+    },
+    "s0": 0,
+    "race": {
+     "pt": 1,
+     "seq": 1
+    },
+    "err": []
+   }
+  },
+  {
+   "id": "[05]",
+   "name": "Prep saved, app closed and reopened, \"Nasıl geçti?\" + linked Sedona: one experience, linked rounds, three separate scores, counted once",
+   "pass": true,
+   "details": {
+    "home": true,
+    "back": {
+     "flow": "return",
+     "status": "talked",
+     "exp": "Bana tuhaf bakacak",
+     "score": 2
+    },
+    "e": [
+     {
+      "kind": "prep",
+      "start": 7,
+      "practice": 4,
+      "oc": 2,
+      "st": "talked",
+      "aw": false,
+      "rounds": [
+       "breath",
+       "sedona*"
+      ]
+     }
+    ],
+    "s": {
+     "count": 1,
+     "pairs": 1,
+     "avg": 3,
+     "outcomes": {
+      "talked": 1,
+      "not_talked": 0,
+      "not_suitable": 0,
+      "unspecified": 0,
+      "none": 0
+     }
+    },
+    "err": []
+   }
+  },
+  {
+   "id": "[06]",
+   "name": "Scores 0/10/empty, increase/same wording, 7→4,3→5,0→0,∅→4 = 4 sessions, 3 pairs, 0.33 decrease; local midnight boundaries; one lesson id across TR/EN",
+   "pass": true,
+   "details": {
+    "s1": {
+     "count": 4,
+     "pairs": 3,
+     "avg": 0.3333333333333333,
+     "outcomes": {
+      "talked": 0,
+      "not_talked": 0,
+      "not_suitable": 0,
+      "unspecified": 0,
+      "none": 4
+     }
+    },
+    "txt": {
+     "s1": "ortalama 0,33 puan azalma (3 eşleşmiş oturum)",
+     "up": "ortalama 2,00 puan artış (1 eşleşmiş oturum)",
+     "same": "ortalama değişmedi (1 eşleşmiş oturum)"
+    },
+    "up": -2,
+    "same": 0,
+    "ext": 0,
+    "k": [
+     true,
+     2,
+     1
+    ],
+    "cust": 1,
+    "zero": 0,
+    "none": null,
+    "keys": [
+     "sud"
+    ],
+    "doneCount": 1
+   }
+  },
+  {
+   "id": "[07]",
+   "name": "800+1 legacy records migrate once (no 800 cap, no duplicates on re-run/re-import), JSON and 6.2 CSV restore separately, corrupt files rejected safely, storage failure never reports \"saved\"",
+   "pass": true,
+   "details": {
+    "det": {
+     "n": 801,
+     "hasKey": true,
+     "read": 2
+    },
+    "m1": {
+     "n": 801,
+     "tap": 8,
+     "goal": 3,
+     "sud": "opened62",
+     "eft": "opened62",
+     "five": [
+      5,
+      5
+     ],
+     "ap0": "unspecified",
+     "keyInData": false,
+     "oldKept": true
+    },
+    "m2": 801,
+    "i1": {
+     "fresh": 0,
+     "same": 802,
+     "ok": true,
+     "n": 802
+    },
+    "i2": 802,
+    "bad": [
+     false,
+     "json",
+     false,
+     "format",
+     802
+    ],
+    "c1": {
+     "rows": 801,
+     "added": 0,
+     "n": 802,
+     "sameTopic": true
+    },
+    "csvFresh": [
+     801,
+     0
+    ],
+    "fail": {
+     "ok": false,
+     "banner": true,
+     "mem": true,
+     "retry": true,
+     "stored": 803,
+     "n": 803
+    },
+    "csvOut": {
+     "bom": true,
+     "guard": true,
+     "noNote": true,
+     "withNote": true,
+     "crlf": true
+    },
+    "parsed": "Şu \"alıntı\"; ve\nsatır",
+    "err": []
+   }
+  },
+  {
+   "id": "[08]",
+   "name": "AI with a fake provider: unselected notes never sent, preview == request, shortcut opens the right task, edited pair lands in the right session, cancel/network/late answer/double-send handled, key never stored, crisis text not sent",
+   "pass": true,
+   "details": {
+    "r1": "{\"model\":\"claude-haiku-5-5\",\"max_tokens\":700,\"system\":\"Kullanıcıyla Türkçe konuş. Doğal, sakin ve kısa yaz; İngilizceden çevrilmiş gibi cümle kurma. You are a guide inside an app for approach anxiety that uses EFT tapping and the Sedona Method. Offer one useful question or one practical option at a ",
+    "r2has": [
+     true,
+     false
+    ],
+    "r3": [
+     true,
+     false
+    ],
+    "top": [
+     "eft.pairs",
+     null
+    ],
+    "draft": "Kurulum cümlemi ve kısa hatırlatmamı daha doğal hale getirmeme yardım et.",
+    "pairs": [
+     {
+      "setup": "Sessizlikten çekiniyorum. Şu an böyle hissetmeme izin verebilirim.",
+      "reminder": "Sessizlik"
+     },
+     {
+      "setup": "<b>x</b>",
+      "reminder": "y"
+     }
+    ],
+    "applied": {
+     "setup": "Sessizlikten çekiniyorum. Şu an böyle hissetmeme izin verebilirim.",
+     "rem": "Sessizlik anı",
+     "step": "eft",
+     "ph": "setup",
+     "open": false
+    },
+    "cancel": {
+     "msgs": 2,
+     "err": "cancel",
+     "draft": "İptal testi"
+    },
+    "net": {
+     "err": "network",
+     "ready": true
+    },
+    "late": {
+     "inThread": false,
+     "anywhere": false
+    },
+    "lateSent": true,
+    "tr": [
+     {
+      "role": "user",
+      "content": "Merhaba dünya"
+     }
+    ],
+    "dbl": 1,
+    "keyStored": false,
+    "crisis": {
+     "sent": 0,
+     "card": true
+    },
+    "err": []
+   }
+  },
+  {
+   "id": "[6.2-1]",
+   "name": "Language/theme switch keeps the active session and typed text, never auto-translates",
+   "pass": true,
+   "details": {
+    "b1": true,
+    "b2": true,
+    "b3": true,
+    "b4": true,
+    "b6": true,
+    "b7": true,
+    "b7b": true
+   }
+  },
+  {
+   "id": "[6.2-2]",
+   "name": "Sedona no longer writes 5 when no score was chosen",
+   "pass": true,
+   "details": {
+    "b1": true,
+    "b2": true,
+    "b3": true,
+    "b4": true,
+    "b6": true,
+    "b7": true,
+    "b7b": true
+   }
+  },
+  {
+   "id": "[6.2-3]",
+   "name": "Opening a lesson only marks it \"started\"; one id per lesson across languages (see [06])",
+   "pass": true,
+   "details": {
+    "b1": true,
+    "b2": true,
+    "b3": true,
+    "b4": true,
+    "b6": true,
+    "b7": true,
+    "b7b": true
+   }
+  },
+  {
+   "id": "[6.2-4]",
+   "name": "No 800-entry cap; failed writes surface an error (see [07])",
+   "pass": true,
+   "details": {
+    "b1": true,
+    "b2": true,
+    "b3": true,
+    "b4": true,
+    "b6": true,
+    "b7": true,
+    "b7b": true
+   }
+  },
+  {
+   "id": "[6.2-5]",
+   "name": "AI context: notes and other modules excluded unless chosen; full preview (see [08])",
+   "pass": true,
+   "details": "covered by [08]"
+  },
+  {
+   "id": "[6.2-6]",
+   "name": "AI shortcut label, action and task share one stable id",
+   "pass": true,
+   "details": {
+    "b1": true,
+    "b2": true,
+    "b3": true,
+    "b4": true,
+    "b6": true,
+    "b7": true,
+    "b7b": true
+   }
+  },
+  {
+   "id": "[6.2-7]",
+   "name": "One session controller, one interval, cleared on exit; real active time (see [04])",
+   "pass": true,
+   "details": {
+    "b1": true,
+    "b2": true,
+    "b3": true,
+    "b4": true,
+    "b6": true,
+    "b7": true,
+    "b7b": true
+   }
+  }
+ ]
+}

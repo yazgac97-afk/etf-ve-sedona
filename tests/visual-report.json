@@ -1,0 +1,1226 @@
+[
+ {
+  "tag": "320x640-dark-tr",
+  "name": "today",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "practice",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "breath",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "quickAfter",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "prepScore",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "eftTopic",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "eftSetup",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "eftTap",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "eftResult",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "sedonaWay",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "sedonaQ",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "learn",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "lesson",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "log",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "logDetail",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "settings",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "320x640-dark-tr",
+  "name": "guide",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "today",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "practice",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "breath",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "quickAfter",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "prepScore",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "eftTopic",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "eftSetup",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "eftTap",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "eftResult",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "sedonaWay",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "sedonaQ",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "learn",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "lesson",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "log",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "logDetail",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "settings",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "360x780-light-tr",
+  "name": "guide",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "today",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "practice",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "breath",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "quickAfter",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "prepScore",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "eftTopic",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "eftSetup",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "eftTap",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "eftResult",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "sedonaWay",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "sedonaQ",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "learn",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "lesson",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "log",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "logDetail",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "settings",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr",
+  "name": "guide",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "today",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "practice",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "breath",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "quickAfter",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "prepScore",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "eftTopic",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "eftSetup",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "eftTap",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "eftResult",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "sedonaWay",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "sedonaQ",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "learn",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "lesson",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "log",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "logDetail",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "settings",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-light-en",
+  "name": "guide",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "today",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "practice",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "breath",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "quickAfter",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "prepScore",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "eftTopic",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "eftSetup",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "eftTap",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "eftResult",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "sedonaWay",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "sedonaQ",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "learn",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "lesson",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "log",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "logDetail",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "settings",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "412x900-dark-tr-x1.3",
+  "name": "guide",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "today",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "practice",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "breath",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "quickAfter",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "prepScore",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "eftTopic",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "eftSetup",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "eftTap",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "eftResult",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "sedonaWay",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "sedonaQ",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "learn",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "lesson",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "log",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "logDetail",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "settings",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "600x900-dark-tr",
+  "name": "guide",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "today",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "practice",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "breath",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "quickAfter",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "prepScore",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "eftTopic",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "eftSetup",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "eftTap",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "eftResult",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "sedonaWay",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "sedonaQ",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "learn",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "lesson",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "log",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "logDetail",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "settings",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "768x1024-light-tr",
+  "name": "guide",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "today",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "practice",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "breath",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "quickAfter",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "prepScore",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "eftTopic",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "eftSetup",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "eftTap",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "eftResult",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "sedonaWay",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "sedonaQ",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "learn",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "lesson",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "log",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "logDetail",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "settings",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-dark-tr",
+  "name": "guide",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "today",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "practice",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "breath",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "quickAfter",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "prepScore",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "eftTopic",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "eftSetup",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "eftTap",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "eftResult",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "sedonaWay",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "sedonaQ",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "learn",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "lesson",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "log",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "logDetail",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "settings",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ },
+ {
+  "tag": "1440x900-light-en",
+  "name": "guide",
+  "overflowX": 0,
+  "wide": [],
+  "small": [],
+  "clipped": []
+ }
+]

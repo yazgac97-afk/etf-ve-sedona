@@ -1,0 +1,12 @@
+node_modules/
+tests/shots/
+tests/release-shots/
+*.pem
+*.p12
+*.jks
+*.keystore
+*.apk
+android/app/src/main/assets/
+android/.gradle/
+android/build/
+android/app/build/

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EFT ve Sedona — 6.2 verisini dışa aktar</title>
+<style>
+body{font:16px/1.5 system-ui,"Segoe UI",sans-serif;background:#101215;color:#E8EDF2;max-width:640px;margin:0 auto;padding:24px}
+h1{font-size:1.35rem;font-weight:600;margin:0 0 8px}p{color:#B7C0CA}button{font:inherit;font-weight:600;min-height:48px;padding:0 20px;border-radius:8px;border:0;background:#73CDEB;color:#101215;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px}dt{color:#8C96A1}dd{margin:0;font-family:ui-monospace,Consolas,monospace}
+.box{border:1px solid #2A3038;border-radius:8px;padding:16px;margin:16px 0;background:#16191D}
+</style></head><body>
+<h1>6.2 verisini dışa aktar</h1>
+<p>Bu sayfa yalnızca bu bilgisayardaki, bu tarayıcı profilinde duran EFT ve Sedona 6.2 kayıtlarını okur ve bir dosyaya yazar.
+İnternete hiçbir şey göndermez, eski veriyi silmez veya değiştirmez. API anahtarı dosyaya <b>yazılmaz</b>.</p>
+<p>Ne zaman gerekir? 7.0'ı açtığında "6.2 kayıtları bulundu" kartı görünmüyorsa (ör. 7.0'ı başka bir tarayıcıda ya da başka bir Windows kullanıcısında açtıysan).
+Bu dosyayı 6.2'yi açtığın tarayıcıda aç, oluşan dosyayı 7.0'da <i>Kayıt → İçe aktar</i> ile seç.</p>
+<div class="box" id="sum">Okunuyor…</div>
+<button id="go" disabled>Dosyayı kaydet</button>
+<p id="msg"></p>
+<script>
+(function () {
+  function get(k) { try { var v = localStorage.getItem(k); return v == null ? null : JSON.parse(v); } catch (e) { return null; } }
+  function raw(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  var yr = get('yr'), set = get('set'), read = get('read');
+  var data = { app: 'eft-ve-sedona-6.2', exportedAt: new Date().toISOString(), yr: Array.isArray(yr) ? yr : [], set: set && typeof set === 'object' ? set : null,
+    read: Array.isArray(read) ? read : [], mode: raw('mode') ? get('mode') : null, lang: raw('lang') ? get('lang') : null };
+  var sum = document.getElementById('sum'), go = document.getElementById('go'), msg = document.getElementById('msg');
+  var notes = data.yr.filter(function (r) { return r && r.n; }).length;
+  sum.innerHTML = '<dl><dt>Kayıt</dt><dd>' + data.yr.length + '</dd><dt>Notlu kayıt</dt><dd>' + notes + '</dd><dt>Açılmış ders</dt><dd>' + data.read.length +
+    '</dd><dt>Ayarlar</dt><dd>' + (data.set ? 'var' : 'yok') + '</dd><dt>API anahtarı</dt><dd>' + (raw('key') ? 'var — dosyaya yazılmayacak' : 'yok') + '</dd></dl>' +
+    (notes ? '<p>Dosya özel notlarını da içerir; güvenli bir yerde sakla.</p>' : '');
+  if (!data.yr.length && !data.set && !data.read.length) { sum.insertAdjacentHTML('beforeend', '<p>Bu tarayıcı profilinde 6.2 verisi bulunamadı. 6.2\'yi hangi tarayıcıda açıyorsan bu dosyayı orada aç.</p>'); return; }
+  go.disabled = false;
+  go.onclick = function () {
+    var blob = new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' }), a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = 'eft-ve-sedona-6.2-veri-' + new Date().toISOString().slice(0, 10) + '.json';
+    document.body.appendChild(a); a.click(); a.remove(); msg.textContent = 'Dosya indirildi. Şimdi 7.0\'da Kayıt → İçe aktar ile bu dosyayı seç.';
+  };
+})();
+</script></body></html>
